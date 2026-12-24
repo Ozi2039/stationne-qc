@@ -1,0 +1,5 @@
+node_modules/
+dist/
+src/data/zones.json
+*.log
+.DS_Store
